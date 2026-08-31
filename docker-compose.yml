@@ -1,0 +1,9 @@
+version: '3.8'
+
+services:
+  games-bloco-certo:
+    build: .
+    container_name: games-bloco-certo
+    ports:
+      - "8080:80"
+    restart: always
