@@ -1,0 +1,10 @@
+# Godot-specific ignores
+.godot/
+*.import
+export_credentials.cfg
+extension_list.cfg
+
+# OS / Editor ignores
+.DS_Store
+Thumbs.db
+*.tmp

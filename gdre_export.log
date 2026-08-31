@@ -1,0 +1,36 @@
+GDRE Tools v2.6.4
+Windows 10.0.14393, headless
+Opening file: C:/Users/Administrator/game_origami_extracted/BlocoCerto_Game_Origami/Game 0.1.exe
+Loaded 195 imported files
+Detected Engine Version: 4.7.0
+Detected Bytecode Revision: 4.5.0-stable (ebc36a7)
+Successfully loaded PCK!
+Version: 4.7.0
+Verified 433 files, no errors detected!
+Extracted 433 files, no errors detected!
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     10
+Scripts not decompiled:                 0
+Imported resources for export session:  195
+Successfully converted:                 195
+Lossy:                                  3
+Rewrote metadata:                       170
+Non-importable conversions:             0
+Not converted:                          0
+Failed conversions:                     0
+-------------
+
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 4.7.0 to edit the project.
+
+*******************************************************************************
+
+Recovery finished in 00m12s
